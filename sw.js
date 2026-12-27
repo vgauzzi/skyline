@@ -1,6 +1,6 @@
-const files = ["app.webmanifest","apple.png","assets/ibm-plex-mono-latin-500-normal-D2yMuP1p.woff2","assets/index-B78HcIOb.js","assets/index-O-KA7I65.css","assets/manrope-cyrillic-wght-normal-CxyjsQmI.woff2","assets/manrope-extra-wght-normal-3zZWPSWo.woff2","assets/manrope-greek-wght-normal-v5EedjdI.woff2","assets/manrope-latin-ext-wght-normal-pZew50i2.woff2","assets/manrope-latin-wght-normal-DJf-PKTH.woff2","assets/manrope-vietnamese-wght-normal-DbIfQeFN.woff2","assets/maplibre-gl-D_ioB0a3.js","assets/maplibre-gl-worker-nLUNR9hF.js","credits.txt","icon-192.png","icon-512.png","icon.svg","index.html"]
+const files = ["app.webmanifest","apple.png","assets/ibm-plex-mono-latin-500-normal-D2yMuP1p.woff2","assets/index-O-KA7I65.css","assets/index-acfX81eL.js","assets/manrope-cyrillic-wght-normal-CxyjsQmI.woff2","assets/manrope-extra-wght-normal-3zZWPSWo.woff2","assets/manrope-greek-wght-normal-v5EedjdI.woff2","assets/manrope-latin-ext-wght-normal-pZew50i2.woff2","assets/manrope-latin-wght-normal-DJf-PKTH.woff2","assets/manrope-vietnamese-wght-normal-DbIfQeFN.woff2","assets/maplibre-gl-D_ioB0a3.js","assets/maplibre-gl-worker-nLUNR9hF.js","credits.txt","icon-192.png","icon-512.png","icon.svg","index.html"]
 const prefix = 'skyline-' + self.registration.scope + '-'
-const name = prefix + 'c7588bc4ad20'
+const name = prefix + '0c167990ef8b'
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
